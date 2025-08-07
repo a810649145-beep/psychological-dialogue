@@ -4,7 +4,7 @@
 本项目是一个结合 LoRA 微调和 RAG（Retrieval-Augmented Generation）技术的心理学对话系统，旨在为心理学研究或辅助心理咨询提供智能化支持。前端界面基于 Gradio 搭建，用户可通过网页交互实现对话体验。
 
 ## 🔧 技术栈
-- 🤖 大语言模型（如 Qwen、ChatGLM 等）
+- 🤖 大语言模型
 - 🔧 LoRA（低秩适配）进行微调
 - 🔍 RAG（检索增强生成）融合本地知识库
 - 🌐 Gradio 前端交互界面
